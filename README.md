@@ -1,0 +1,75 @@
+# Estudio exámenes finales ASIR · 1º trimestre
+
+Web interactiva para estudiar los exámenes finales de 1º ASIR. Explicaciones cortas, ejercicios que se corrigen solos y guías paso a paso.
+
+## Asignaturas
+
+La portada tiene una tarjeta por asignatura.
+
+- Planificación y administración de redes (UD2): subnetting, VLSM y montar una red completa en Packet Tracer.
+- Lenguajes de marcas (Tema 2): XML Schema (XSD), del enunciado al esquema y al XML válido.
+- Bases de datos y Fundamentos de hardware: tarjetas preparadas, pendientes de contenido.
+
+## Cómo se usa
+
+No hay que instalar nada. Se abre `index.html` con doble clic en cualquier navegador. El progreso se guarda en el propio navegador.
+
+## Cuaderno
+
+El botón «Cuaderno» de la cabecera abre una hoja al lado de la lección para hacer cuentas a mano con el ratón, el dedo o un lápiz. Tiene lápiz, goma, colores, grosores, deshacer, varias hojas, papel de cuadros y descarga en PNG. Se guarda en el navegador.
+
+## Qué hay dentro
+
+### Redes
+
+| Sección | Qué hace |
+|---|---|
+| Guía de estudio | Ruta en 7 etapas con casillas y progreso |
+| Lo básico, Subnetting y VLSM | Lecciones con interruptores de bits, calculadora explicada y asistente VLSM |
+| Ejercicios | Generador infinito por niveles, ejercicios resueltos del tema y simulacro con cronómetro |
+| Test | Subnetting y teoría, con la explicación de cada respuesta |
+| Montar la red | Asistente de 9 pasos con la topología interactiva |
+| Prácticas de repaso | Las dos prácticas resueltas (rutas por defecto, Wi-Fi y NAT) |
+| Generador de red | Del enunciado a la tabla de direccionamiento y los comandos de cada router |
+| Comandos y CLI | Chuleta con buscador y un router simulado con retos |
+| Teoría y diagnóstico | Fichas, tarjetas de memoria, fallos típicos y checklist de entrega |
+
+### Lenguajes de marcas
+
+| Sección | Qué hace |
+|---|---|
+| Guía de estudio | Ruta en 7 etapas y el método en 6 pasos |
+| XSD desde cero, Estructura y Tipos | Lecciones con selector de compositores, de cardinalidades y probador de patrones |
+| Ejercicio tipo examen | XML Rent a Car resuelto en 11 pasos: árbol, palabras clave, XSD por piezas, XML y fallos para provocar |
+| Del enunciado al código | Eliges la frase del enunciado y genera el XSD |
+| Ejercicios resueltos | Tienda, biblioteca, academia y centro deportivo, y un revisor de despistes típicos |
+| Chuleta, test y tarjetas | Tabla «el enunciado dice / se escribe» con buscador, 15 preguntas y 22 tarjetas |
+
+## Estructura
+
+```
+index.html
+css/estilos.css
+js/nucleo/        motor de cálculo (ip.js), progreso, navegación y componentes
+js/asignaturas.js índice de asignaturas (las tarjetas de la portada)
+js/inicio.js      portada
+js/redes/         páginas de redes
+js/marcas/        páginas de lenguajes de marcas (datos.js: enunciados y soluciones)
+pruebas/          comprobaciones automáticas
+<asignatura>/material/   apuntes del profesor (no se suben al repositorio)
+```
+
+## Añadir otra asignatura
+
+1. En `js/asignaturas.js`, rellenar sus `grupos` (el menú) y quitar `pronto: true`.
+2. Crear `js/<id>/` con un archivo por página: `App.pagina('<id>/tema', { titulo, render })`.
+3. Enlazar los archivos nuevos en `index.html`.
+
+## Pruebas
+
+```
+node pruebas/ip.pruebas.js
+node pruebas/marcas.pruebas.js
+```
+
+La primera comprueba el motor de cálculo de redes con los ejercicios resueltos del temario. La segunda pasa cada XSD y cada XML de lenguajes de marcas por un validador de XML Schema (necesita Windows con PowerShell).

@@ -1,0 +1,9 @@
+# Material del profesor: no se sube al repositorio
+*.pdf
+*/material/
+
+# Configuración local
+.claude/
+.vscode/
+Thumbs.db
+desktop.ini

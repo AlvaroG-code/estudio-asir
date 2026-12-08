@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estudio exámenes finales ASIR · 1º trimestre</title>
+<meta name="description" content="Web interactiva para estudiar los exámenes finales de 1º ASIR: redes, lenguajes de marcas y más, con guías paso a paso.">
+<link rel="stylesheet" href="css/estilos.css">
+<script>
+(function () {
+  try {
+    var t = JSON.parse(localStorage.getItem('estudio-asir') || '{}').tema;
+    if (t) document.documentElement.setAttribute('data-tema', t);
+  } catch (e) {}
+})();
+</script>
+</head>
+<body>
+<header class="barra">
+  <button id="btn-menu" class="icono" aria-label="Abrir menú">☰</button>
+  <a class="marca" href="#/"><span class="logo">A</span><span>Estudio exámenes finales ASIR <small>· 1º trimestre</small></span></a>
+  <span class="hueco"></span>
+  <button id="btn-cuaderno" class="icono con-texto" aria-label="Abrir o cerrar el cuaderno" title="Cuaderno para hacer cuentas a mano">✏️ <span>Cuaderno</span></button>
+  <button id="btn-tema" class="icono" aria-label="Cambiar tema claro u oscuro" title="Tema claro / oscuro">◐</button>
+</header>
+<div class="marco">
+  <nav id="menu" aria-label="Secciones"></nav>
+  <main id="vista"></main>
+</div>
+<noscript><p style="padding:2rem">Esta web necesita JavaScript para funcionar.</p></noscript>
+
+<script src="js/nucleo/ip.js"></script>
+<script src="js/nucleo/almacen.js"></script>
+<script src="js/nucleo/ui.js"></script>
+<script src="js/nucleo/cuaderno.js"></script>
+<script src="js/nucleo/rutas.js"></script>
+<script src="js/asignaturas.js"></script>
+<script src="js/inicio.js"></script>
+<script src="js/redes/guia.js"></script>
+<script src="js/redes/fundamentos.js"></script>
+<script src="js/redes/subnetting.js"></script>
+<script src="js/redes/vlsm.js"></script>
+<script src="js/redes/generador.js"></script>
+<script src="js/redes/practica.js"></script>
+<script src="js/redes/test.js"></script>
+<script src="js/redes/montaje.js"></script>
+<script src="js/redes/comandos.js"></script>
+<script src="js/redes/cli.js"></script>
+<script src="js/redes/teoria.js"></script>
+<script src="js/redes/diagnostico.js"></script>
+<script src="js/marcas/datos.js"></script>
+<script src="js/marcas/guia.js"></script>
+<script src="js/marcas/lecciones.js"></script>
+<script src="js/marcas/examen.js"></script>
+<script src="js/marcas/practica.js"></script>
+<script src="js/marcas/repaso.js"></script>
+<script>App.iniciar();</script>
+</body>
+</html>
