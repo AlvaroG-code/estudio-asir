@@ -65,7 +65,7 @@
     ]
   });
 
-  /* Preparadas para el fin de semana: todavía sin contenido. */
+  /* Preparada para más adelante: todavía sin contenido. */
   App.asignaturas.push({
     id: 'bbdd', pronto: true,
     icono: '🗄️', color: '#10b981', color2: '#14b8a6',
@@ -75,10 +75,31 @@
   });
 
   App.asignaturas.push({
-    id: 'hardware', pronto: true,
+    id: 'hardware',
     icono: '🖥️', color: '#f59e0b', color2: '#ef4444',
     nombre: 'Fundamentos de hardware',
-    resumen: 'Pendiente de añadir el material.',
-    etiquetas: []
+    resumen: 'UT1 y UT2 · Arquitectura, componentes, software, malware, mantenimiento y compresión.',
+    etiquetas: ['Componentes', 'Malware', 'Huffman', 'Proyectos'],
+    grupos: [
+      { nombre: 'Empieza aquí', items: [
+        { ruta: 'hardware', icono: '🧭', titulo: 'Guía de estudio' }
+      ] },
+      { nombre: 'UT1 · Hardware', items: [
+        { ruta: 'hardware/arquitectura', icono: '🧠', titulo: 'Arquitectura del ordenador' },
+        { ruta: 'hardware/componentes', icono: '🔌', titulo: 'Componentes y conectores' }
+      ] },
+      { nombre: 'UT2 · Software', items: [
+        { ruta: 'hardware/software', icono: '💿', titulo: 'Software y sistemas operativos' },
+        { ruta: 'hardware/malware', icono: '🦠', titulo: 'Malware y antivirus' },
+        { ruta: 'hardware/mantenimiento', icono: '🧰', titulo: 'Mantenimiento y copias' },
+        { ruta: 'hardware/compresion', icono: '🗜️', titulo: 'Compresión: RLE y Huffman' }
+      ] },
+      { nombre: 'Proyectos', items: [
+        { ruta: 'hardware/proyectos', icono: '📝', titulo: 'Los 3 proyectos' }
+      ] },
+      { nombre: 'Repasar', items: [
+        { ruta: 'hardware/test', icono: '✅', titulo: 'Test, tarjetas y preguntas' }
+      ] }
+    ]
   });
 })();

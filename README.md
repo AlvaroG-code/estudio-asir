@@ -8,7 +8,8 @@ La portada tiene una tarjeta por asignatura.
 
 - Planificación y administración de redes (UD2): subnetting, VLSM y montar una red completa en Packet Tracer.
 - Lenguajes de marcas (Tema 2): XML Schema (XSD), del enunciado al esquema y al XML válido.
-- Bases de datos y Fundamentos de hardware: tarjetas preparadas, pendientes de contenido.
+- Fundamentos de hardware (UT1 y UT2): arquitectura, componentes, software, malware, mantenimiento, compresión y los 3 proyectos de investigación.
+- Bases de datos: tarjeta preparada, pendiente de contenido.
 
 ## Cómo se usa
 
@@ -45,6 +46,20 @@ El botón «Cuaderno» de la cabecera abre una hoja al lado de la lección para 
 | Ejercicios resueltos | Tienda, biblioteca, academia y centro deportivo, y un revisor de despistes típicos |
 | Chuleta, test y tarjetas | Tabla «el enunciado dice / se escribe» con buscador, 15 preguntas y 22 tarjetas |
 
+### Fundamentos de hardware
+
+| Sección | Qué hace |
+|---|---|
+| Guía de estudio | Ruta en 7 etapas y las ideas clave |
+| Arquitectura del ordenador | UC, ALU, memoria y buses, con un simulador del ciclo de instrucción paso a paso |
+| Componentes y conectores | Placa base, RAM, gráfica, discos y conectores, con calculadora de tiempos de transferencia |
+| Software y sistemas operativos | Clasificación, licencias, sistemas operativos y virtualización |
+| Malware y antivirus | Tipos de malware, técnicas de detección y casos para identificar |
+| Mantenimiento y copias | Utilidades de Windows y Linux, y simulador de copias incrementales y diferenciales |
+| Compresión | RLE y Huffman interactivos (árbol, códigos y bits), LZ77 y formatos |
+| Los 3 proyectos | Qué pide cada parte y definiciones cortas de cada concepto |
+| Test, tarjetas y preguntas | 20 preguntas, 40 tarjetas y la autoevaluación del tema resuelta |
+
 ## Estructura
 
 ```
@@ -55,6 +70,7 @@ js/asignaturas.js índice de asignaturas (las tarjetas de la portada)
 js/inicio.js      portada
 js/redes/         páginas de redes
 js/marcas/        páginas de lenguajes de marcas (datos.js: enunciados y soluciones)
+js/hardware/      páginas de fundamentos de hardware (algoritmos.js: Huffman, RLE y copias)
 pruebas/          comprobaciones automáticas
 <asignatura>/material/   apuntes del profesor (no se suben al repositorio)
 ```
@@ -70,6 +86,7 @@ pruebas/          comprobaciones automáticas
 ```
 node pruebas/ip.pruebas.js
 node pruebas/marcas.pruebas.js
+node pruebas/hardware.pruebas.js
 ```
 
-La primera comprueba el motor de cálculo de redes con los ejercicios resueltos del temario. La segunda pasa cada XSD y cada XML de lenguajes de marcas por un validador de XML Schema (necesita Windows con PowerShell).
+La primera comprueba el motor de cálculo de redes con los ejercicios resueltos del temario. La segunda pasa cada XSD y cada XML de lenguajes de marcas por un validador de XML Schema (necesita Windows con PowerShell). La tercera comprueba Huffman, RLE y las copias de seguridad con los ejemplos resueltos de la UT2.

@@ -401,3 +401,28 @@ body.cuaderno-grande .cu-tirador { display: none; }
   body.cuaderno-abierto.menu-abierto #menu { transform: none; }
   body.cuaderno-abierto.portada #btn-menu { display: none; }
 }
+
+/* ───────── Fundamentos de hardware ───────── */
+.mono { font-family: ui-monospace, Consolas, monospace; }
+.ciclo { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: .6rem; margin-bottom: .8rem; }
+.ciclo-caja { border: 2px solid var(--borde); border-radius: var(--radio); padding: .6rem; display: flex; flex-direction: column; gap: .3rem; }
+.ciclo-caja > b { font-size: .95rem; }
+.ciclo-caja span { font-size: .85rem; padding: .25rem .5rem; border-radius: 8px; background: var(--panel2); transition: background .25s, color .25s, transform .25s; }
+.ciclo-caja span.on { background: var(--acento); color: #fff; transform: translateX(4px); font-weight: 600; }
+.vel { display: grid; grid-template-columns: 11rem 1fr 6.5rem; align-items: center; gap: .6rem; margin: .3rem 0; font-size: .92rem; }
+.vel b { text-align: right; }
+.vel-barra { height: 12px; background: var(--panel2); border-radius: 99px; overflow: hidden; }
+.vel-barra i { display: block; height: 100%; background: linear-gradient(90deg, var(--c1), var(--c2)); border-radius: 99px; }
+.copias { display: grid; grid-template-columns: repeat(7, 1fr); gap: .35rem; margin: .6rem 0; }
+.copia { border: 2px solid var(--borde); border-radius: 10px; padding: .45rem .2rem; text-align: center; display: flex; flex-direction: column; gap: .15rem; font-size: .85rem; }
+.copia small { color: var(--suave); font-size: .72rem; }
+.copia.usa { border-color: var(--ok); background: var(--ok-suave); }
+.copia.sobra { opacity: .5; }
+.copia.falla { border-color: var(--mal); color: var(--mal); }
+.copia.nada { opacity: .3; }
+.rama { display: inline-block; min-width: 1.1rem; text-align: center; font-family: ui-monospace, Consolas, monospace; font-weight: 700; color: var(--acento); }
+.marca-comp { display: inline-block; background: var(--panel2); border-radius: 99px; padding: .05rem .55rem; font-weight: 600; font-size: .85rem; }
+@media (max-width: 640px) {
+  .vel { grid-template-columns: 7.5rem 1fr 5rem; font-size: .82rem; }
+  .copias { grid-template-columns: repeat(4, 1fr); }
+}

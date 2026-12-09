@@ -6,7 +6,7 @@
   App.pagina = function (ruta, def) { App.paginas[ruta] = def; };
 
   /* Páginas donde hay que calcular: llevan un botón para abrir el cuaderno. */
-  var CON_CUADERNO = /^redes\/(fundamentos|subnetting|vlsm|practica|test|montaje|repaso|generador)$/;
+  var CON_CUADERNO = /^(redes\/(fundamentos|subnetting|vlsm|practica|test|montaje|repaso|generador)|hardware\/compresion)$/;
 
   function leerHash() {
     var h = location.hash.replace(/^#\/?/, '');
