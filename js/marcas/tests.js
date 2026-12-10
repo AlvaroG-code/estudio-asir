@@ -91,8 +91,8 @@
     });
   }
 
-  paginaTest('marcas/test-ud1', 'Test UD1 · Lenguajes de marcas y XML',
+  paginaTest('marcas/test-ud1', 'Test unidad 1 · Lenguajes de marcas y XML',
     'Qué es un lenguaje de marcas, tipos y usos, XML, su estructura, documentos bien formados y espacios de nombres.', UD1);
-  paginaTest('marcas/test-ud2', 'Test UD2 · Validación: DTD y XML Schema',
+  paginaTest('marcas/test-ud2', 'Test unidad 2 · Validación: DTD y XML Schema',
     'Bien formado frente a válido, DTD (elementos, cardinalidades, atributos y entidades) y lo básico de XSD.', UD2);
 })();

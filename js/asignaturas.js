@@ -48,6 +48,10 @@
       { nombre: 'Empieza aquí', items: [
         { ruta: 'marcas', icono: '🧭', titulo: 'Guía de estudio' }
       ] },
+      { nombre: 'Tests por unidad', items: [
+        { ruta: 'marcas/test-ud1', icono: '1️⃣', titulo: 'Test unidad 1' },
+        { ruta: 'marcas/test-ud2', icono: '2️⃣', titulo: 'Test unidad 2' }
+      ] },
       { nombre: 'Aprender', items: [
         { ruta: 'marcas/base', icono: '🧱', titulo: 'XSD desde cero' },
         { ruta: 'marcas/estructura', icono: '🌳', titulo: 'Estructura: orden y repeticiones' },
@@ -61,10 +65,6 @@
       { nombre: 'Repasar', items: [
         { ruta: 'marcas/chuleta', icono: '📄', titulo: 'Chuleta de XSD' },
         { ruta: 'marcas/test', icono: '✅', titulo: 'Test y tarjetas' }
-      ] },
-      { nombre: 'Tests por unidad', items: [
-        { ruta: 'marcas/test-ud1', icono: '📝', titulo: 'Test UD1 · XML' },
-        { ruta: 'marcas/test-ud2', icono: '📝', titulo: 'Test UD2 · DTD y XSD' }
       ] }
     ]
   });
