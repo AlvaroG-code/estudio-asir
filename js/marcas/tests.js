@@ -70,6 +70,73 @@
       exp: 'Simple: solo un valor, sin hijos ni atributos (type="xs:string", xs:date…). Si tiene hijos o atributos, necesita xs:complexType.' }
   ] };
 
+  /* Segunda tanda: 15 preguntas distintas de cada unidad. */
+  var UD1B = { id: 'marcas-ud1b', preguntas: [
+    { p: 'Un archivo tiene una sintaxis formal, símbolos y etiquetas. ¿Eso lo convierte en un lenguaje de programación?', ops: ['Sí, siempre.', 'No: tener código no significa programar. Si solo describe y estructura información, es de marcas.', 'Sí, si tiene más de 100 líneas.', 'Solo si usa etiquetas.'], ok: 1,
+      exp: 'Lo que distingue a un lenguaje de programación es que define instrucciones y comportamientos (condiciones, bucles, operaciones). HTML y XML no hacen eso.' },
+    { p: '¿Qué diferencia principal hay entre XML y HTML?', ops: ['HTML describe datos con etiquetas propias y XML usa etiquetas fijas.', 'XML permite crear tus propias etiquetas para describir datos; HTML usa etiquetas predefinidas para estructurar páginas web.', 'Son el mismo lenguaje con distinto nombre.', 'XML solo sirve para páginas web.'], ok: 1,
+      exp: 'HTML le dice al navegador cómo está estructurada una página (h1, p, a, img…). XML organiza y describe datos con las etiquetas que tú decidas. Tienen finalidades distintas: ninguno es «mejor».' },
+    { p: '¿De qué lenguajes proviene XML?', ops: ['De Java y C', 'De HTML y CSS', 'De GML y SGML', 'De JSON y YAML'], ok: 2,
+      exp: 'XML viene de GML (Generalized Markup Language) y de SGML (Standard Generalized Markup Language).' },
+    { p: '¿En qué año se lanzó XML?', ops: ['1985', '1998', '2005', '2012'], ok: 1,
+      exp: 'Se lanzó en 1998. Es un formato abierto: se puede usar libremente y sin coste.' },
+    { p: '¿En qué dos partes se estructura un documento XML?', ops: ['Cabecera y pie', 'Prólogo y cuerpo', 'Head y body', 'Declaración y estilo'], ok: 1,
+      exp: 'El prólogo tiene información sobre el documento (la declaración XML) y el cuerpo, los elementos con los datos. Además puede haber comentarios.' },
+    { p: '¿Qué tres atributos puede llevar la declaración ' + k('<?xml ... ?>') + '?', ops: ['name, type y value', 'version, encoding y standalone', 'lang, charset y root', 'id, class y style'], ok: 1,
+      exp: 'version indica la versión de XML, encoding la codificación (por ejemplo UTF-8) y standalone si depende o no de un DTD externo.' },
+    { p: 'A diferencia de HTML, en XML la etiqueta de cierre…', ops: ['es opcional.', 'es obligatoria.', 'no existe.', 'solo se pone en el elemento raíz.'], ok: 1,
+      exp: 'En XML todo elemento que se abre se cierra: ' + k('<nombre>Laura</nombre>') + ', o con la forma abreviada de elemento vacío ' + k('<foto/>') + '.' },
+    { p: '¿Por qué ' + k('<Nombre>Laura</nombre>') + ' es un error?', ops: ['Porque Laura lleva mayúscula.', 'Porque XML distingue mayúsculas y minúsculas: apertura y cierre deben llamarse exactamente igual.', 'Porque falta un atributo.', 'No es un error.'], ok: 1,
+      exp: 'Nombre y nombre son nombres distintos para XML. La etiqueta de cierre tiene que coincidir exactamente con la de apertura.' },
+    { p: '¿Cuál de estos atributos está bien escrito?', ops: [k('<precio moneda=EUR>'), k('<precio moneda="EUR\'>'), k('<precio moneda=\'EUR\'>'), k('<precio moneda>')], ok: 2,
+      exp: 'El valor siempre va entre comillas, simples o dobles, pero la de cierre tiene que ser del mismo tipo que la de apertura. Y todo atributo debe tener un valor.' },
+    { p: '¿Qué hace el procesador XML con un comentario ' + k('<!-- ... -->') + '?', ops: ['Lo trata como un elemento más.', 'Lo ignora: no forma parte de los datos.', 'Lo muestra como error.', 'Lo convierte en atributo.'], ok: 1,
+      exp: 'Los comentarios son para las personas: explican o documentan partes del XML. Se abren con &lt;!-- y se cierran con --&gt;.' },
+    { p: '¿Cuántos elementos raíz puede tener un documento XML bien formado?', ops: ['Ninguno', 'Exactamente uno', 'Dos como máximo', 'Los que se quiera'], ok: 1,
+      exp: 'Hay un único elemento raíz que contiene a todos los demás. Si hay dos elementos al mismo nivel sin un padre común, el documento no está bien formado.' },
+    { p: '¿Por qué NO está bien formado ' + k('<producto id="1" id="2">') + '?', ops: ['Porque los valores son números.', 'Porque un mismo atributo no puede aparecer dos veces en el mismo elemento.', 'Porque id es una palabra reservada.', 'Sí está bien formado.'], ok: 1,
+      exp: 'Es una de las reglas de un XML bien formado: sin atributos repetidos en el mismo elemento.' },
+    { p: 'En ' + k('<precio moneda="EUR">50</precio>') + ', ¿qué papel tiene moneda?', ops: ['Es el contenido del elemento.', 'Es un atributo: añade información sobre el contenido (metainformación).', 'Es un elemento hijo.', 'Es el elemento raíz.'], ok: 1,
+      exp: 'El contenido es 50. El atributo moneda nos dice algo más sobre ese dato: que el precio está en euros.' },
+    { p: '¿Qué hay realmente dentro de un archivo .docx o .xlsx?', ops: ['Un único archivo binario sin estructura.', 'Varios archivos estructurados, muchos en XML, empaquetados en un comprimido.', 'Código Java compilado.', 'Una base de datos SQL.'], ok: 1,
+      exp: 'Los formatos ofimáticos modernos son archivos ZIP con XML dentro. Si le cambias la extensión a .zip, puedes abrirlo y verlos.' },
+    { p: 'En ' + k('<catalogo xmlns:lib="http://ejemplo.com/libros">') + ', ¿qué identifica de verdad el vocabulario?', ops: ['El prefijo lib', 'La URI http://ejemplo.com/libros', 'El elemento catalogo', 'La palabra xmlns'], ok: 1,
+      exp: 'El prefijo es solo una abreviatura que elegimos para el documento. Lo que identifica de forma única el vocabulario es la URI.' }
+  ] };
+
+  var UD2B = { id: 'marcas-ud2b', preguntas: [
+    { p: '¿Qué es validar un documento XML?', ops: ['Abrirlo en el navegador.', 'Comprobar si cumple un conjunto de reglas definidas previamente.', 'Comprimirlo para enviarlo.', 'Convertirlo a HTML.'], ok: 1,
+      exp: 'Las reglas controlan la estructura y, según la tecnología, también los tipos de datos y los valores. Validar detecta errores antes de que una aplicación procese los datos.' },
+    { p: '¿Cuál de estas NO es una herramienta para validar XML?', ops: ['Eclipse', 'Visual Studio Code', 'Un validador online', 'Paint'], ok: 3,
+      exp: 'Se valida con entornos de desarrollo como Eclipse o VS Code, o con validadores online desde el navegador.' },
+    { p: '¿Necesita un XML un DTD o un XSD para estar bien formado?', ops: ['Sí, siempre.', 'No: estar bien formado solo depende de la sintaxis de XML.', 'Solo si tiene atributos.', 'Solo si tiene más de un nivel.'], ok: 1,
+      exp: 'Bien formado = sintácticamente correcto. El DTD o el XSD solo hacen falta para comprobar si además es válido.' },
+    { p: '¿Cómo se enlaza un XML con un DTD externo llamado agenda.dtd?', ops: [k('<!DOCTYPE agenda SYSTEM "agenda.dtd">'), k('<?xml-dtd href="agenda.dtd"?>'), k('<agenda dtd="agenda.dtd">'), k('<!ELEMENT agenda "agenda.dtd">')], ok: 0,
+      exp: 'La declaración DOCTYPE lleva el nombre del elemento raíz, la palabra SYSTEM y la ruta del archivo .dtd.' },
+    { p: '¿Qué declara ' + k('<!ELEMENT salto EMPTY>') + '?', ops: ['Que salto contiene texto.', 'Que salto es un elemento vacío, sin contenido.', 'Que salto puede contener cualquier cosa.', 'Que salto es opcional.'], ok: 1,
+      exp: 'EMPTY: sin contenido (en el XML se escribe ' + k('<salto/>') + '). Puede tener atributos.' },
+    { p: '¿Qué significa ' + k('ANY') + ' en ' + k('<!ELEMENT notas ANY>') + '?', ops: ['Que notas está vacío.', 'Que notas solo contiene texto.', 'Que notas puede contener cualquier contenido.', 'Que notas se repite.'], ok: 2,
+      exp: 'ANY no pone ninguna restricción. Es cómodo pero apenas controla nada, así que se usa poco.' },
+    { p: 'En un DTD, ¿qué significa ' + k('<!ELEMENT agenda (contacto*)>') + '?', ops: ['agenda tiene exactamente un contacto.', 'agenda tiene cero o más contactos.', 'agenda tiene uno o más contactos.', 'agenda tiene cero o un contacto.'], ok: 1,
+      exp: '* : cero o más. + : uno o más. ? : cero o uno. Sin símbolo: exactamente uno.' },
+    { p: '¿Qué hace ' + k('<!ATTLIST factura moneda CDATA #FIXED "EUR">') + '?', ops: ['moneda es opcional y puede valer cualquier cosa.', 'moneda siempre vale EUR: no puede tener otro valor.', 'moneda es obligatoria y sin valor por defecto.', 'moneda es un identificador único.'], ok: 1,
+      exp: '#FIXED obliga a un valor constante. Si el atributo aparece con otro valor, el XML no es válido.' },
+    { p: '¿Qué significa ' + k('<!ATTLIST pedido estado (pendiente|enviado) "pendiente">') + '?', ops: ['estado es obligatorio.', 'estado solo admite pendiente o enviado y, si no se pone, vale pendiente.', 'estado admite cualquier texto.', 'estado vale siempre enviado.'], ok: 1,
+      exp: 'La lista entre paréntesis limita los valores. El valor entre comillas del final es el valor por defecto.' },
+    { p: 'En un ATTLIST, ¿qué admite un atributo de tipo ' + k('CDATA') + '?', ops: ['Solo números.', 'Cualquier texto.', 'Solo una lista de valores.', 'Solo identificadores únicos.'], ok: 1,
+      exp: 'CDATA es texto libre. Para limitar los valores se usa una enumeración, y para valores únicos, ID.' },
+    { p: '¿Para qué sirve el tipo ' + k('IDREF') + ' en un atributo?', ops: ['Para crear un identificador nuevo.', 'Para hacer referencia al ID de otro elemento que exista en el documento.', 'Para declarar una entidad.', 'Para que el atributo sea opcional.'], ok: 1,
+      exp: 'Por ejemplo, un préstamo con ' + k('socio="S01"') + ' que apunta al socio cuyo ID es S01. Si ese ID no existe, el XML no es válido.' },
+    { p: '¿Qué es ' + k('<!ENTITY aviso SYSTEM "aviso.txt">') + '?', ops: ['Una entidad general interna.', 'Una entidad general externa: su contenido está en otro archivo.', 'Una entidad de parámetro.', 'Un elemento vacío.'], ok: 1,
+      exp: 'En las internas el contenido se escribe en la propia declaración. En las externas se indica con SYSTEM dónde está el archivo.' },
+    { p: '¿Dónde se usan las entidades de parámetro, las que se escriben con %?', ops: ['En el contenido del XML.', 'Dentro del propio DTD, para reutilizar trozos de declaraciones.', 'En los atributos del elemento raíz.', 'En el XSD.'], ok: 1,
+      exp: 'Se declaran con ' + k('<!ENTITY % nombre "...">') + ' y se usan con %nombre; dentro del DTD. Las generales se usan con &amp;nombre; en el XML.' },
+    { p: '«El tiempo estimado debe ser un número decimal positivo». ¿Con qué se puede comprobar?', ops: ['Solo con DTD.', 'Con XSD, porque tiene tipos de datos y restricciones; DTD lo trata como texto.', 'Con los dos igual.', 'Con ninguno.'], ok: 1,
+      exp: 'DTD controla la estructura (qué elementos, en qué orden, cuántas veces), pero no tipos como decimal o fecha. Para eso hace falta XSD.' },
+    { p: 'En XSD, ¿qué es una declaración <b>global</b>?', ops: ['La que está dentro de un complexType.', 'La que es hija directa de xs:schema: se puede reutilizar con ref y puede ser el elemento raíz.', 'La que tiene minOccurs="0".', 'La que lleva el prefijo xsi.'], ok: 1,
+      exp: 'Las locales están dentro de otro elemento y solo valen ahí. Las globales se declaran al primer nivel de xs:schema.' }
+  ] };
+
   /* Copia del test con las opciones barajadas, para que la buena no esté siempre en la misma letra. */
   function barajar(def) {
     return { id: def.id, preguntas: def.preguntas.map(function (q) {
@@ -79,20 +146,35 @@
     }) };
   }
 
-  function paginaTest(ruta, titulo, entrada, def) {
+  /* tandas: lista de tests de 15 preguntas. El botón «Otras 15 preguntas» pasa a la siguiente tanda. */
+  function paginaTest(ruta, titulo, entrada, tandas) {
     App.pagina(ruta, {
       titulo: titulo,
       render: function (c) {
+        var n = 0;
         c.innerHTML = '<div class="ceja">Tests por unidad</div><h1>' + titulo + '</h1><p class="entrada">' + entrada + '</p>' +
-          '<p class="suave">Pulsa una respuesta y te digo al momento si es la buena y por qué. Mejor nota: ' +
-          Almacen.get('nota:' + def.id, 0) + ' de ' + def.preguntas.length + '.</p><div></div>';
-        UI.quiz(c.lastChild, barajar(def));
+          '<div class="botones"><button type="button" class="btn otra">🔄 Otras 15 preguntas</button><span class="suave cual"></span></div>' +
+          '<p class="suave nota-tanda"></p><div class="caja-test"></div>';
+        var caja = c.querySelector('.caja-test'), cual = c.querySelector('.cual'), nota = c.querySelector('.nota-tanda');
+        function pintar() {
+          var def = tandas[n];
+          cual.textContent = 'Tanda ' + (n + 1) + ' de ' + tandas.length;
+          nota.textContent = 'Pulsa una respuesta y te digo al momento si es la buena y por qué. Mejor nota en esta tanda: ' +
+            Almacen.get('nota:' + def.id, 0) + ' de ' + def.preguntas.length + '.';
+          UI.quiz(caja, barajar(def));
+        }
+        c.querySelector('.otra').addEventListener('click', function () {
+          n = (n + 1) % tandas.length;
+          pintar();
+          c.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+        pintar();
       }
     });
   }
 
   paginaTest('marcas/test-ud1', 'Test unidad 1 · Lenguajes de marcas y XML',
-    'Qué es un lenguaje de marcas, tipos y usos, XML, su estructura, documentos bien formados y espacios de nombres.', UD1);
+    'Qué es un lenguaje de marcas, tipos y usos, XML, su estructura, documentos bien formados y espacios de nombres.', [UD1, UD1B]);
   paginaTest('marcas/test-ud2', 'Test unidad 2 · Validación: DTD y XML Schema',
-    'Bien formado frente a válido, DTD (elementos, cardinalidades, atributos y entidades) y lo básico de XSD.', UD2);
+    'Bien formado frente a válido, DTD (elementos, cardinalidades, atributos y entidades) y lo básico de XSD.', [UD2, UD2B]);
 })();

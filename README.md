@@ -45,7 +45,7 @@ El botón «Cuaderno» de la cabecera abre una hoja al lado de la lección para 
 | Del enunciado al código | Eliges la frase del enunciado y genera el XSD |
 | Ejercicios resueltos | Tienda, biblioteca, academia y centro deportivo, y un revisor de despistes típicos |
 | Chuleta, test y tarjetas | Tabla «el enunciado dice / se escribe» con buscador, 15 preguntas y 22 tarjetas |
-| Tests por unidad | Test de la UD1 (lenguajes de marcas y XML) y de la UD2 (DTD y XML Schema), 15 preguntas cada uno con las opciones barajadas |
+| Tests por unidad | Test unidad 1 (lenguajes de marcas y XML) y Test unidad 2 (DTD y XML Schema): dos tandas de 15 preguntas cada uno, con un botón para pasar a otras 15 y las opciones barajadas |
 
 ### Fundamentos de hardware
 
