@@ -42,8 +42,8 @@
     id: 'marcas',
     icono: '🏷️', color: '#ec4899', color2: '#f97316',
     nombre: 'Lenguajes de marcas',
-    resumen: 'Tema 2 · XML Schema (XSD): del enunciado al esquema y al XML válido.',
-    etiquetas: ['XSD', 'Restricciones', 'Ejercicio de examen'],
+    resumen: 'UD1 y UD2 · XML, DTD y XML Schema (XSD): del enunciado al esquema y al XML válido.',
+    etiquetas: ['XML', 'DTD', 'XSD', 'Tests UD1 y UD2'],
     grupos: [
       { nombre: 'Empieza aquí', items: [
         { ruta: 'marcas', icono: '🧭', titulo: 'Guía de estudio' }
@@ -61,6 +61,10 @@
       { nombre: 'Repasar', items: [
         { ruta: 'marcas/chuleta', icono: '📄', titulo: 'Chuleta de XSD' },
         { ruta: 'marcas/test', icono: '✅', titulo: 'Test y tarjetas' }
+      ] },
+      { nombre: 'Tests por unidad', items: [
+        { ruta: 'marcas/test-ud1', icono: '📝', titulo: 'Test UD1 · XML' },
+        { ruta: 'marcas/test-ud2', icono: '📝', titulo: 'Test UD2 · DTD y XSD' }
       ] }
     ]
   });

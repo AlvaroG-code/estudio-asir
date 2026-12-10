@@ -7,7 +7,7 @@ Web interactiva para estudiar los exámenes finales de 1º ASIR. Explicaciones c
 La portada tiene una tarjeta por asignatura.
 
 - Planificación y administración de redes (UD2): subnetting, VLSM y montar una red completa en Packet Tracer.
-- Lenguajes de marcas (Tema 2): XML Schema (XSD), del enunciado al esquema y al XML válido.
+- Lenguajes de marcas (UD1 y UD2): XML, DTD y XML Schema (XSD), con un test de 15 preguntas por unidad.
 - Fundamentos de hardware (UT1 y UT2): arquitectura, componentes, software, malware, mantenimiento, compresión y los 3 proyectos de investigación.
 - Bases de datos: tarjeta preparada, pendiente de contenido.
 
@@ -45,6 +45,7 @@ El botón «Cuaderno» de la cabecera abre una hoja al lado de la lección para 
 | Del enunciado al código | Eliges la frase del enunciado y genera el XSD |
 | Ejercicios resueltos | Tienda, biblioteca, academia y centro deportivo, y un revisor de despistes típicos |
 | Chuleta, test y tarjetas | Tabla «el enunciado dice / se escribe» con buscador, 15 preguntas y 22 tarjetas |
+| Tests por unidad | Test de la UD1 (lenguajes de marcas y XML) y de la UD2 (DTD y XML Schema), 15 preguntas cada uno con las opciones barajadas |
 
 ### Fundamentos de hardware
 
