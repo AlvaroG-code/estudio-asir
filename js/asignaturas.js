@@ -69,13 +69,41 @@
     ]
   });
 
-  /* Preparada para más adelante: todavía sin contenido. */
   App.asignaturas.push({
-    id: 'bbdd', pronto: true,
+    id: 'bbdd',
     icono: '🗄️', color: '#10b981', color2: '#14b8a6',
     nombre: 'Bases de datos',
-    resumen: 'Pendiente de añadir el material.',
-    etiquetas: []
+    resumen: 'Modelo entidad-relación y SQL (MySQL) · Tipo test de 50 preguntas con −1/3.',
+    etiquetas: ['E-R', 'SQL', 'JOIN', 'Subconsultas', 'Simulacro'],
+    grupos: [
+      { nombre: 'Empieza aquí', items: [
+        { ruta: 'bbdd', icono: '🧭', titulo: 'Guía de estudio' },
+        { ruta: 'bbdd/conceptos', icono: '💡', titulo: 'Conceptos básicos' }
+      ] },
+      { nombre: 'Modelo entidad-relación', items: [
+        { ruta: 'bbdd/er-basico', icono: '🔷', titulo: 'Entidades, atributos y relaciones' },
+        { ruta: 'bbdd/er-cardinalidad', icono: '🔢', titulo: 'Cardinalidades' },
+        { ruta: 'bbdd/er-avanzado', icono: '🧩', titulo: 'E-R avanzado' },
+        { ruta: 'bbdd/er-tablas', icono: '🔁', titulo: 'Del E-R a tablas' },
+        { ruta: 'bbdd/er-ejercicios', icono: '✏️', titulo: 'Ejercicios E-R resueltos' }
+      ] },
+      { nombre: 'SQL', items: [
+        { ruta: 'bbdd/ventas', icono: '🛒', titulo: 'La base de datos ventas' },
+        { ruta: 'bbdd/tablas', icono: '🏗️', titulo: 'Crear tablas' },
+        { ruta: 'bbdd/insert', icono: '➕', titulo: 'INSERT' },
+        { ruta: 'bbdd/modificar', icono: '✂️', titulo: 'UPDATE, DELETE, TRUNCATE y DROP' },
+        { ruta: 'bbdd/select', icono: '🔍', titulo: 'SELECT y WHERE' },
+        { ruta: 'bbdd/join', icono: '🔗', titulo: 'JOIN: unir tablas' },
+        { ruta: 'bbdd/agrupar', icono: '📊', titulo: 'GROUP BY y HAVING' },
+        { ruta: 'bbdd/subconsultas', icono: '🪆', titulo: 'Subconsultas' }
+      ] },
+      { nombre: 'Examen', items: [
+        { ruta: 'bbdd/consejos', icono: '🎯', titulo: 'Consejos para el tipo test' },
+        { ruta: 'bbdd/examenes', icono: '📄', titulo: 'Los exámenes del profesor' },
+        { ruta: 'bbdd/simulacro', icono: '⏱️', titulo: 'Simulacro de 50 preguntas' },
+        { ruta: 'bbdd/repaso', icono: '🃏', titulo: 'Tarjetas y chuleta' }
+      ] }
+    ]
   });
 
   App.asignaturas.push({

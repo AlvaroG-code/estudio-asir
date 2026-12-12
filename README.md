@@ -61,6 +61,18 @@ El botón «Cuaderno» de la cabecera abre una hoja al lado de la lección para 
 | Los 3 proyectos | Qué pide cada parte y definiciones cortas de cada concepto |
 | Test, tarjetas y preguntas | 20 preguntas, 40 tarjetas y la autoevaluación del tema resuelta |
 
+### Bases de datos
+
+| Sección | Qué hace |
+|---|---|
+| Guía de estudio y conceptos | Ruta en 8 etapas; SGBD, claves, NULL, ACID y diccionario de datos |
+| Modelo entidad-relación | 5 páginas aparte: piezas, cardinalidades (con botón para ver el par junto al origen o al destino), débiles, jerarquías, agregación, paso a tablas y los ejercicios 6 a 10 resueltos |
+| SQL | La base ventas, crear tablas, INSERT, UPDATE/DELETE, SELECT, JOIN, GROUP BY y subconsultas, con ejemplos cuyo resultado está comprobado en SQLite |
+| Consejos para el tipo test | La cuenta de la penalización, cómo comparar opciones, trampas de NULL y pistas del enunciado |
+| Los exámenes del profesor | Qué cae, las 20 preguntas repetidas y las respuestas del segundo parcial |
+| Simulacro | 50 preguntas al azar de un banco de 84, modo examen (90 min, −1/3) o práctica, con lo que devuelve cada opción |
+| Tarjetas y chuleta | 45 tarjetas y recetas de SQL |
+
 ## Estructura
 
 ```
@@ -72,6 +84,8 @@ js/inicio.js      portada
 js/redes/         páginas de redes
 js/marcas/        páginas de lenguajes de marcas (datos.js: enunciados y soluciones)
 js/hardware/      páginas de fundamentos de hardware (algoritmos.js: Huffman, RLE y copias)
+js/bbdd/          páginas de bases de datos (datos.js: base ventas y ejemplos; banco.js: preguntas;
+                  resultados.js: generado con node pruebas/bbdd.pruebas.js --generar)
 pruebas/          comprobaciones automáticas
 <asignatura>/material/   apuntes del profesor (no se suben al repositorio)
 ```
@@ -88,6 +102,7 @@ pruebas/          comprobaciones automáticas
 node pruebas/ip.pruebas.js
 node pruebas/marcas.pruebas.js
 node pruebas/hardware.pruebas.js
+node pruebas/bbdd.pruebas.js
 ```
 
-La primera comprueba el motor de cálculo de redes con los ejercicios resueltos del temario. La segunda pasa cada XSD y cada XML de lenguajes de marcas por un validador de XML Schema (necesita Windows con PowerShell). La tercera comprueba Huffman, RLE y las copias de seguridad con los ejemplos resueltos de la UT2.
+La primera comprueba el motor de cálculo de redes con los ejercicios resueltos del temario. La segunda pasa cada XSD y cada XML de lenguajes de marcas por un validador de XML Schema (necesita Windows con PowerShell). La tercera comprueba Huffman, RLE y las copias de seguridad con los ejemplos resueltos de la UT2. La cuarta ejecuta en SQLite (incluido en Node 22) cada ejemplo de SQL y cada opción del banco de preguntas: la correcta tiene que dar el resultado esperado y las incorrectas, otro distinto.
