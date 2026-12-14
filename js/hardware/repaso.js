@@ -64,9 +64,9 @@
   ];
 
   App.pagina('hardware/test', {
-    titulo: 'Test, tarjetas y preguntas',
+    titulo: 'Test 1 · Repaso general',
     render: function (c, params) {
-      c.innerHTML = '<div class="ceja">Repasar</div><h1>Test, tarjetas y preguntas</h1><p class="entrada">Veinte preguntas de las dos unidades, cuarenta tarjetas de memoria y las preguntas de autoevaluación del tema con su respuesta.</p><div id="ht"></div>';
+      c.innerHTML = '<div class="ceja">Repasar · 1 de 5</div><h1>Test 1 · Repaso general</h1><p class="entrada">Veinte preguntas de las dos unidades, cuarenta tarjetas de memoria y las preguntas de autoevaluación del tema con su respuesta. Hay 4 tests más en el menú, cada uno con 20 preguntas distintas: <a href="#/hardware/test2">2</a>, <a href="#/hardware/test3">3</a>, <a href="#/hardware/test4">4</a> y <a href="#/hardware/test5">5</a>.</p><div id="ht"></div>';
       UI.pestanas(c.querySelector('#ht'), [
         { id: 'test', titulo: 'Test', render: function (el) { el.innerHTML = '<div></div>'; UI.quiz(el.firstChild, TEST); } },
         { id: 'tarjetas', titulo: 'Tarjetas de memoria', render: function (el) { el.innerHTML = '<p>Piensa la respuesta y pulsa la tarjeta para girarla.</p><div></div>'; UI.tarjetas(el.lastChild, TARJETAS); } },

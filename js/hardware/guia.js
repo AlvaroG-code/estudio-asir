@@ -38,7 +38,11 @@
       ['Hacer MISSISSIPPI en el cuaderno y comprobarlo', 'hardware/compresion']
     ] },
     { t: 'Repaso final', meta: 'Comprobar que sale sin mirar.', items: [
-      ['Hacer el test (objetivo: 16 de 20)', 'hardware/test'],
+      ['Hacer el test 1 de repaso general (objetivo: 16 de 20)', 'hardware/test'],
+      ['Hacer el test 2: procesador, memoria y buses', 'hardware/test2'],
+      ['Hacer el test 3: componentes y conectores', 'hardware/test3'],
+      ['Hacer el test 4: software, sistemas operativos y malware', 'hardware/test4'],
+      ['Hacer el test 5: mantenimiento, copias y compresión', 'hardware/test5'],
       ['Pasar las tarjetas de memoria', 'hardware/test?t=tarjetas'],
       ['Responder las preguntas de autoevaluación sin mirar', 'hardware/test?t=preguntas']
     ] }
@@ -71,7 +75,7 @@
         '<h2>Si vas justo de tiempo</h2>' +
         UI.tabla(['Tiempo', 'Qué hacer'], [
           ['2 días', 'Día 1: UT1 (etapas 1 y 2). Día 2: UT2 (etapas 3 a 6) y el repaso.'],
-          ['1 día', 'Las tablas de cada página, Huffman a mano, el test y las tarjetas.'],
+          ['1 día', 'Las tablas de cada página, Huffman a mano, los 5 tests y las tarjetas.'],
           ['1 hora', 'Las «ideas clave» de abajo, Huffman con ABRACADABRA y las tarjetas.']
         ]) +
         '<h2>Las ideas clave</h2><div class="tarjeta">' +

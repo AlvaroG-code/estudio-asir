@@ -59,7 +59,8 @@ El botón «Cuaderno» de la cabecera abre una hoja al lado de la lección para 
 | Mantenimiento y copias | Utilidades de Windows y Linux, y simulador de copias incrementales y diferenciales |
 | Compresión | RLE y Huffman interactivos (árbol, códigos y bits), LZ77 y formatos |
 | Los 3 proyectos | Qué pide cada parte y definiciones cortas de cada concepto |
-| Test, tarjetas y preguntas | 20 preguntas, 40 tarjetas y la autoevaluación del tema resuelta |
+| Test 1, tarjetas y autoevaluación | 20 preguntas generales, 40 tarjetas y la autoevaluación del tema resuelta |
+| Tests 2 a 5 | 80 preguntas más por bloques (procesador y memoria, componentes, software y malware, mantenimiento y compresión), sin repetir ninguna |
 
 ### Bases de datos
 

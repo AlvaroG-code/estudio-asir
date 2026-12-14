@@ -130,7 +130,11 @@
         { ruta: 'hardware/proyectos', icono: '📝', titulo: 'Los 3 proyectos' }
       ] },
       { nombre: 'Repasar', items: [
-        { ruta: 'hardware/test', icono: '✅', titulo: 'Test, tarjetas y preguntas' }
+        { ruta: 'hardware/test', icono: '✅', titulo: 'Test 1 · Repaso general' },
+        { ruta: 'hardware/test2', icono: '🧠', titulo: 'Test 2 · Procesador, memoria y buses' },
+        { ruta: 'hardware/test3', icono: '🔌', titulo: 'Test 3 · Componentes y conectores' },
+        { ruta: 'hardware/test4', icono: '🦠', titulo: 'Test 4 · Software, SO y malware' },
+        { ruta: 'hardware/test5', icono: '🗜️', titulo: 'Test 5 · Mantenimiento y compresión' }
       ] }
     ]
   });
