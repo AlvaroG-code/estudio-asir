@@ -60,6 +60,7 @@ El botón «Cuaderno» de la cabecera abre una hoja al lado de la lección para 
 | Compresión | RLE y Huffman interactivos (árbol, códigos y bits), LZ77 y formatos |
 | Los 3 proyectos | Qué pide cada parte y definiciones cortas de cada concepto |
 | Test 1, tarjetas y autoevaluación | 20 preguntas generales, 40 tarjetas y la autoevaluación del tema resuelta |
+| Tests mixtos A y B | 50 preguntas cada uno con todo el temario mezclado (10 de cada test); entre los dos salen las 100 |
 | Tests 2 a 5 | 80 preguntas más por bloques (procesador y memoria, componentes, software y malware, mantenimiento y compresión), sin repetir ninguna |
 
 ### Bases de datos

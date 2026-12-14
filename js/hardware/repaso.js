@@ -25,6 +25,8 @@
     { p: '¿Por qué un .mp4 casi no reduce al meterlo en un .zip?', ops: ['Porque ZIP es con pérdida', 'Porque ya está comprimido y no le queda redundancia', 'Porque es muy grande', 'Porque ZIP no admite vídeo'], ok: 1, exp: 'MP4 ya es un formato comprimido.' }
   ] };
 
+  window.HardwareTest1 = TEST;
+
   var TARJETAS = [
     ['UCP', 'Procesador + memoria principal.'], ['Unidad de control', 'Interpreta instrucciones, da órdenes al resto y atiende interrupciones.'],
     ['ALU', 'Hace operaciones aritméticas y lógicas.'], ['PC / RI', 'PC: dirección de la siguiente instrucción. RI: la instrucción actual.'],

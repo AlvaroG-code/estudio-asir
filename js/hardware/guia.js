@@ -43,6 +43,8 @@
       ['Hacer el test 3: componentes y conectores', 'hardware/test3'],
       ['Hacer el test 4: software, sistemas operativos y malware', 'hardware/test4'],
       ['Hacer el test 5: mantenimiento, copias y compresión', 'hardware/test5'],
+      ['Hacer el test mixto A de 50 preguntas (objetivo: 40 de 50)', 'hardware/mixto-a'],
+      ['Hacer el test mixto B de 50 preguntas (objetivo: 40 de 50)', 'hardware/mixto-b'],
       ['Pasar las tarjetas de memoria', 'hardware/test?t=tarjetas'],
       ['Responder las preguntas de autoevaluación sin mirar', 'hardware/test?t=preguntas']
     ] }

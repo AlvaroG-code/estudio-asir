@@ -134,7 +134,9 @@
         { ruta: 'hardware/test2', icono: '🧠', titulo: 'Test 2 · Procesador, memoria y buses' },
         { ruta: 'hardware/test3', icono: '🔌', titulo: 'Test 3 · Componentes y conectores' },
         { ruta: 'hardware/test4', icono: '🦠', titulo: 'Test 4 · Software, SO y malware' },
-        { ruta: 'hardware/test5', icono: '🗜️', titulo: 'Test 5 · Mantenimiento y compresión' }
+        { ruta: 'hardware/test5', icono: '🗜️', titulo: 'Test 5 · Mantenimiento y compresión' },
+        { ruta: 'hardware/mixto-a', icono: '🎲', titulo: 'Test mixto A · 50 preguntas' },
+        { ruta: 'hardware/mixto-b', icono: '🎯', titulo: 'Test mixto B · 50 preguntas' }
       ] }
     ]
   });

@@ -16,6 +16,37 @@
       }
     });
   });
+  /* Tests mixtos de 50: 10 preguntas de cada uno de los 5 tests. El mixto A coge las de posición par
+     y el B las impares, así que entre los dos salen las 100 preguntas sin repetir ninguna. */
+  var todos = [window.HardwareTest1].concat(T);
+  [{ id: 'hw-mixto-a', ruta: 'hardware/mixto-a', letra: 'A', resto: 0 }, { id: 'hw-mixto-b', ruta: 'hardware/mixto-b', letra: 'B', resto: 1 }].forEach(function (m) {
+    var titulo = 'Test mixto ' + m.letra + ' · 50 preguntas';
+    App.pagina(m.ruta, {
+      titulo: titulo,
+      render: function (c) {
+        var preguntas = [];
+        todos.forEach(function (t) { t.preguntas.forEach(function (q, i) { if (i % 2 === m.resto) preguntas.push(q); }); });
+        c.innerHTML = '<div class="ceja">Repasar · test mixto ' + m.letra + '</div><h1>' + titulo + '</h1>' +
+          '<p class="entrada">Todo el temario mezclado, como en un examen: 10 preguntas de cada uno de los 5 tests. ' +
+          'El mixto ' + (m.letra === 'A' ? 'B' : 'A') + ' tiene las otras 50, así que entre los dos salen las 100 preguntas. Pulsa una respuesta y te digo al momento si es la buena y por qué.</p>' +
+          '<p class="suave">Mejor nota: ' + Almacen.get('nota:' + m.id, 0) + ' de 50. Las preguntas y las opciones cambian de orden cada vez que entras o repites.</p><div></div>';
+        var caja = c.lastChild;
+        function mezclar() {
+          for (var i = preguntas.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), x = preguntas[i]; preguntas[i] = preguntas[j]; preguntas[j] = x; }
+        }
+        function pintar() {
+          mezclar();
+          UI.quiz(caja, barajar({ id: m.id, preguntas: preguntas }));
+          // «Repetir test» vuelve a mezclar preguntas y opciones (se cambia el botón por uno nuevo sin el aviso original)
+          var b = caja.querySelector('.repetir'), nuevo = b.cloneNode(true);
+          b.parentNode.replaceChild(nuevo, b);
+          nuevo.addEventListener('click', function () { pintar(); c.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+        }
+        pintar();
+      }
+    });
+  });
+
   /* Copia del test con las opciones en otro orden (la buena se recoloca). */
   function barajar(t) {
     return { id: t.id, preguntas: t.preguntas.map(function (q) {
